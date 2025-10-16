@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import API from "../api";
+// import API from "../api";
 import CompanyCard from "./CompanyCard";
 import Filters from "./Filters";
 import Pagination from "./Pagination";
@@ -12,10 +12,57 @@ const CompanyList = () => {
   const perPage = 4;
 
   useEffect(() => {
-    API.get("/companies")
-      .then(res => setCompanies(res.data))
-      .catch(err => console.log(err));
-  }, []);
+  const dummyData = [
+     { "id": 1, "name": "TechNova", "location": "Hyderabad", "industry": "Software", "employees": 120 },
+    { "id": 2, "name": "EcoBuild", "location": "Bangalore", "industry": "Construction", "employees": 48 },
+    { "id": 3, "name": "MediCore", "location": "Chennai", "industry": "Healthcare", "employees": 220 },
+    { "id": 4, "name": "FinEdge", "location": "Mumbai", "industry": "Finance", "employees": 85 },
+    { "id": 5, "name": "GreenLeaf", "location": "Bengaluru", "industry": "Agriculture", "employees": 30 },
+    { "id": 6, "name": "DataCrafters", "location": "Hyderabad", "industry": "Software", "employees": 200 },
+    { "id": 7, "name": "BuildSmart", "location": "Pune", "industry": "Construction", "employees": 60 },
+    { "id": 8, "name": "HealthPlus", "location": "Chennai", "industry": "Healthcare", "employees": 150 },
+    { "id": 9, "name": "MarketPulse", "location": "Delhi", "industry": "Marketing", "employees": 25 },
+    { "id": 10, "name": "CloudWave", "location": "Bangalore", "industry": "Software", "employees": 310 },
+     {
+      "id": 11,
+      "name": "TechMahindra",
+      "location": "Hyderabad",
+      "industry": "Information Technology",
+      "employees": 250
+    },
+    {
+      "id": 12,
+      "name": "Industries",
+      "location": "Bangalore",
+      "industry": "Environmental Services",
+      "employees": 120
+    },
+    {
+      "id": 13,
+      "name": "Falcon",
+      "location": "Mumbai",
+      "industry": "Finance & Analytics",
+      "employees": 300
+    },
+    {
+      "id": 14,
+      "name": "AuroBindo",
+      "location": "Chennai",
+      "industry": "Healthcare & Research",
+      "employees": 180
+    },
+    {
+      "id": 15,
+      "name": "UrbanNest Constructions",
+      "location": "Pune",
+      "industry": "Real Estate",
+      "employees": 90
+    }
+  ];
+
+  setCompanies(dummyData);
+}, []);
+
 
   // Apply filters
   const filtered = companies.filter(c =>

@@ -11,35 +11,35 @@
     { "id": 9, "name": "MarketPulse", "location": "Delhi", "industry": "Marketing", "employees": 25 },
     { "id": 10, "name": "CloudWave", "location": "Bangalore", "industry": "Software", "employees": 310 },
      {
-      "id": 1,
-      "name": "TechNova Solutions",
+      "id": 11,
+      "name": "TechMahindra",
       "location": "Hyderabad",
       "industry": "Information Technology",
       "employees": 250
     },
     {
-      "id": 2,
-      "name": "EcoGreen Industries",
+      "id": 12,
+      "name": "Industries",
       "location": "Bangalore",
       "industry": "Environmental Services",
       "employees": 120
     },
     {
-      "id": 3,
-      "name": "FinEdge Analytics",
+      "id": 13,
+      "name": "Falcon",
       "location": "Mumbai",
       "industry": "Finance & Analytics",
       "employees": 300
     },
     {
-      "id": 4,
-      "name": "HealthBridge Labs",
+      "id": 14,
+      "name": "AuroBindo",
       "location": "Chennai",
       "industry": "Healthcare & Research",
       "employees": 180
     },
     {
-      "id": 5,
+      "id": 15,
       "name": "UrbanNest Constructions",
       "location": "Pune",
       "industry": "Real Estate",
